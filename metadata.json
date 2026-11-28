@@ -1,0 +1,6 @@
+{
+  "name": "Battle Arena 3D",
+  "description": "High-octane 3D tactical shooter with 4 arenas, 5 game modes, 8 weapons, 5 customizable operatives, smart AI bots, and full progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
